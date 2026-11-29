@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "a a",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "update_up_1_15_2:netheriteingot"
+    }
+  },
+  "result": {
+    "item": "update_up_1_15_2:netherarmor_chestplate",
+    "count": 1
+  }
+}

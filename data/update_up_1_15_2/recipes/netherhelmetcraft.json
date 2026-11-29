@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aaa",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "update_up_1_15_2:netheriteingot"
+    }
+  },
+  "result": {
+    "item": "update_up_1_15_2:netherarmor_helmet",
+    "count": 1
+  }
+}

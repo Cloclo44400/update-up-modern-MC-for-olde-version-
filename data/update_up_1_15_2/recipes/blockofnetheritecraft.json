@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "update_up_1_15_2:netheriteingot"
+    }
+  },
+  "result": {
+    "item": "update_up_1_15_2:neyheriteblock",
+    "count": 1
+  }
+}
