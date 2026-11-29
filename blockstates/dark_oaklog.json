@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "update_up_1_15_2:block/dark_oaklog",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "update_up_1_15_2:block/dark_oaklog"
+    },
+    "axis=z": {
+      "model": "update_up_1_15_2:block/dark_oaklog",
+      "x": 90
+    }
+  }
+}

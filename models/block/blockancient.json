@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "update_up_1_15_2:block/ancient_debris_top",
+    "up": "update_up_1_15_2:block/ancient_debris_top",
+    "north": "update_up_1_15_2:block/ancient_debris_side",
+    "east": "update_up_1_15_2:block/ancient_debris_side",
+    "south": "update_up_1_15_2:block/ancient_debris_side",
+    "west": "update_up_1_15_2:block/ancient_debris_side",
+    "particle": "update_up_1_15_2:block/ancient_debris_top"
+  }
+}

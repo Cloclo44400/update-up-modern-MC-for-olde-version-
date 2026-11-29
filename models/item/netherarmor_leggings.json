@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "update_up_1_15_2:item/netherite_leggings"
+  }
+}

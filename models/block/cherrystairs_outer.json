@@ -1,0 +1,9 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "particle": "update_up:block/cherry_planks",
+    "bottom": "update_up:block/cherry_planks",
+    "top": "update_up:block/cherry_planks",
+    "side": "update_up:block/cherry_planks"
+  }
+}

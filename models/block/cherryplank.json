@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "update_up_1_15_2:block/cherry_planks",
+    "particle": "update_up_1_15_2:block/cherry_planks"
+  }
+}

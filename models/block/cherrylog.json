@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "update_up_1_15_2:block/cherry_log_top",
+    "up": "update_up_1_15_2:block/cherry_log_top",
+    "north": "update_up_1_15_2:block/cherry_log",
+    "east": "update_up_1_15_2:block/cherry_log",
+    "south": "update_up_1_15_2:block/cherry_log",
+    "west": "update_up_1_15_2:block/cherry_log",
+    "particle": "update_up_1_15_2:block/cherry_log_top"
+  }
+}

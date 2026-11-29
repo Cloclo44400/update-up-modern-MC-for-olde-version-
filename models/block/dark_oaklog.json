@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "update_up_1_15_2:block/pale_oak_log_top",
+    "up": "update_up_1_15_2:block/pale_oak_log_top",
+    "north": "update_up_1_15_2:block/pale_oak_log",
+    "east": "update_up_1_15_2:block/pale_oak_log",
+    "south": "update_up_1_15_2:block/pale_oak_log",
+    "west": "update_up_1_15_2:block/pale_oak_log",
+    "particle": "update_up_1_15_2:block/pale_oak_log_top"
+  }
+}

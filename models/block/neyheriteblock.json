@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "update_up_1_15_2:block/netherite_block",
+    "particle": "update_up_1_15_2:block/netherite_block"
+  }
+}

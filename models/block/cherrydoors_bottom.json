@@ -1,0 +1,8 @@
+{
+  "parent": "block/door_bottom",
+  "textures": {
+    "particle": "update_up:block/cherry_door_bottom",
+    "bottom": "update_up:block/cherry_door_bottom",
+    "top": "update_up:block/cherry_door_top"
+  }
+}

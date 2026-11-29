@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "update_up_1_15_2:block/cherry_sapling",
+    "particle": "update_up_1_15_2:block/cherry_sapling"
+  }
+}
